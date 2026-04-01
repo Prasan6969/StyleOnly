@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product - StyleSync</title>
+  <link rel="icon" type="image/jpeg" href="images/assets/logo.jpg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="page-shell nav">
+      <a class="brand" href="index.html">
+        <span class="brand-badge" aria-hidden="true"></span>
+        <span>StyleSync</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html" class="active">Shop</a>
+        <a href="builder.html">Outfit Builder</a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+
+      <a href="cart.html" class="cart-chip" aria-label="Open shopping cart">
+        <span>Cart</span>
+        <span class="cart-count" data-cart-count>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="section" data-product-page>
+    <div class="page-shell">
+      <a class="inline-back" href="shop.html">Back to Shop</a>
+
+      <section class="product-detail-layout">
+        <article class="product-visual-card">
+          <img data-product-image src="" alt="Product image" width="900" height="700" loading="eager" />
+        </article>
+
+        <article class="product-info-card">
+          <p class="product-detail-category" data-product-category></p>
+          <h1 data-product-name></h1>
+          <p class="product-detail-price" data-product-price></p>
+          <p class="product-detail-description" data-product-description></p>
+
+          <div class="product-meta-grid">
+            <div>
+              <h3>Fit</h3>
+              <p data-product-fit></p>
+            </div>
+            <div>
+              <h3>Material</h3>
+              <p data-product-material></p>
+            </div>
+            <div>
+              <h3>Care</h3>
+              <p data-product-care></p>
+            </div>
+          </div>
+
+          <div class="product-highlights-wrap">
+            <h3>Highlights</h3>
+            <ul class="product-highlights" data-product-highlights></ul>
+          </div>
+
+          <div class="actions-row">
+            <button class="btn" type="button" data-add-product>Add to Cart</button>
+            <a class="btn btn-outline" href="builder.html">Build Full Outfit</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="section section-top-tight related-section">
+        <h2 class="section-title">You May Also Like</h2>
+        <p class="section-subtitle">More picks from the same category.</p>
+        <div class="grid products-grid" data-related-products></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="page-shell">StyleSync product pages are designed for fast, confident decisions.</div>
+  </footer>
+
+  <div class="toast" data-toast aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop - StyleSync</title>
+  <link rel="icon" type="image/jpeg" href="images/assets/logo.jpg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="page-shell nav">
+      <a class="brand" href="index.html">
+        <span class="brand-badge" aria-hidden="true"></span>
+        <span>StyleSync</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html" class="active">Shop</a>
+        <a href="builder.html">Outfit Builder</a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+
+      <a href="cart.html" class="cart-chip" aria-label="Open shopping cart">
+        <span>Cart</span>
+        <span class="cart-count" data-cart-count>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="page-shell">
+      <h1 class="section-title">Shop Collection</h1>
+      <p class="section-subtitle">Smart basics designed to mix, match, and layer across seasons.</p>
+
+      <div class="toolbar">
+        <div class="filter-group">
+          <button class="active" type="button" data-category-filter="all">All</button>
+          <button type="button" data-category-filter="shirt">Shirts</button>
+          <button type="button" data-category-filter="pants">Pants</button>
+          <button type="button" data-category-filter="shoes">Shoes</button>
+        </div>
+        <input class="search-input" type="search" placeholder="Search by name or category" data-product-search />
+      </div>
+
+      <section class="grid products-grid" data-shop-grid></section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="page-shell">Built for modular wardrobes and clean decisions.</div>
+  </footer>
+
+  <div class="toast" data-toast aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

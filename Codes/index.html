@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StyleSync - Outfit Builder Store</title>
+  <link rel="icon" type="image/jpeg" href="images/assets/logo.jpg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="page-shell nav">
+      <a class="brand" href="index.html">
+        <span class="brand-badge" aria-hidden="true"></span>
+        <span>StyleSync</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="builder.html">Outfit Builder</a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+
+      <a href="cart.html" class="cart-chip" aria-label="Open shopping cart">
+        <span>Cart</span>
+        <span class="cart-count" data-cart-count>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-shell hero">
+      <div>
+        <p class="hero-kicker">New Season // Outfit Intelligence</p>
+        <h1>Build complete looks in seconds.</h1>
+        <p>
+          StyleSync blends premium essentials with a smart outfit composer.
+          Pick your shirt, pants, and shoes, preview them instantly, and add a complete look to cart in one click.
+        </p>
+        <div class="actions-row">
+          <a class="btn" href="builder.html">Build Your Outfit</a>
+          <a class="btn btn-outline" href="shop.html">Explore Shop</a>
+        </div>
+      </div>
+
+      <figure class="hero-panel hero-collage">
+        <img class="hero-card hero-card-tall" src="images/Tshirts/Premium%20Quality%20Cotton%20SOlid%20Shirt%20for%20men.jpg" alt="Premium cotton shirt" loading="eager" width="420" height="600" />
+        <img class="hero-card" src="images/pants/Traveller%20Tech%20Pants.webp" alt="Traveller tech pants" loading="lazy" width="420" height="300" />
+        <img class="hero-card" src="images/Shoes/Caliber%20Shoes%20white%20casual%20sneakers.jpg" alt="White casual sneakers" loading="lazy" width="420" height="300" />
+      </figure>
+    </section>
+
+    <section class="section section-top-tight">
+      <div class="page-shell">
+        <h2 class="section-title">Featured Essentials</h2>
+        <p class="section-subtitle">Editor-approved pieces that pair effortlessly across collections.</p>
+        <div class="grid products-grid" data-featured-products></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="page-shell">StyleSync © 2026. Refined basics. Smarter styling.</div>
+  </footer>
+
+  <div class="toast" data-toast aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

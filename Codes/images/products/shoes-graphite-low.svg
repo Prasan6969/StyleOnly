@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eceff2"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <circle cx="646" cy="82" r="118" fill="#ffffff" opacity="0.42"/>
+  <circle cx="146" cy="506" r="164" fill="#ffffff" opacity="0.34"/>
+  <path d="M202 330 C230 306 286 302 330 320 L418 356 C448 368 468 388 468 412 L182 412 Z" fill="#2f3841"/><path d="M412 298 C448 282 516 280 564 304 L642 344 C668 358 684 380 684 412 L378 412 C378 376 388 324 412 298 Z" fill="#2f3841"/><line x1="216" y1="384" x2="446" y2="384" stroke="#a0afbc" stroke-width="7" opacity="0.5"/><line x1="404" y1="384" x2="656" y2="384" stroke="#a0afbc" stroke-width="7" opacity="0.5"/>
+  <text x="52" y="84" font-size="28" font-family="Manrope, Arial, sans-serif" fill="#212629" opacity="0.84">Graphite Low</text>
+</svg>

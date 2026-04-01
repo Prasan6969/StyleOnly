@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecf0ef"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <circle cx="646" cy="82" r="118" fill="#ffffff" opacity="0.42"/>
+  <circle cx="146" cy="506" r="164" fill="#ffffff" opacity="0.34"/>
+  <path d="M250 146 L330 96 H470 L550 146 L602 132 L640 228 L578 260 L558 500 H242 L222 260 L160 228 L198 132 Z" fill="#8b969c"/><rect x="366" y="104" width="68" height="46" rx="12" fill="#40484e"/><line x1="400" y1="150" x2="400" y2="500" stroke="#40484e" stroke-width="6" opacity="0.6"/>
+  <text x="52" y="84" font-size="28" font-family="Manrope, Arial, sans-serif" fill="#212629" opacity="0.84">Slate Overshirt</text>
+</svg>

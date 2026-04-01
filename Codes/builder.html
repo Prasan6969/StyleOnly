@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Outfit Builder - StyleSync</title>
+  <link rel="icon" type="image/jpeg" href="images/assets/logo.jpg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="page-shell nav">
+      <a class="brand" href="index.html">
+        <span class="brand-badge" aria-hidden="true"></span>
+        <span>StyleSync</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="builder.html" class="active">Outfit Builder</a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+
+      <a href="cart.html" class="cart-chip" aria-label="Open shopping cart">
+        <span>Cart</span>
+        <span class="cart-count" data-cart-count>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="page-shell">
+      <h1 class="section-title">Outfit Builder</h1>
+      <p class="section-subtitle">Choose one piece per category. Preview updates instantly as you style.</p>
+
+      <section class="builder-layout">
+        <article class="builder-panel">
+          <div class="builder-tabs" data-builder-tabs>
+            <button type="button" class="active" data-builder-tab="shirt">Shirt</button>
+            <button type="button" data-builder-tab="pants">Pants</button>
+            <button type="button" data-builder-tab="shoes">Shoes</button>
+          </div>
+          <div class="builder-items" data-builder-list></div>
+        </article>
+
+        <article class="preview-panel">
+          <div class="outfit-preview">
+            <img data-preview-shirt alt="Selected shirt" />
+            <img data-preview-pants alt="Selected pants" />
+            <img data-preview-shoes alt="Selected shoes" />
+          </div>
+
+          <div class="preview-bottom">
+            <div class="meta-line">
+              <strong>Outfit Total</strong>
+              <strong data-builder-total>$0</strong>
+            </div>
+            <p class="suggestion" data-style-suggestion></p>
+            <div class="actions-row">
+              <button class="btn" type="button" data-add-outfit>Add Full Outfit to Cart</button>
+              <button class="btn btn-outline" type="button" data-reset-outfit>Reset Outfit</button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="page-shell">Smart pairing rules included for better visual balance.</div>
+  </footer>
+
+  <div class="toast" data-toast aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

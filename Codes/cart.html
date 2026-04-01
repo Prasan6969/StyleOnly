@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart - StyleSync</title>
+  <link rel="icon" type="image/jpeg" href="images/assets/logo.jpg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="page-shell nav">
+      <a class="brand" href="index.html">
+        <span class="brand-badge" aria-hidden="true"></span>
+        <span>StyleSync</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="builder.html">Outfit Builder</a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+
+      <a href="cart.html" class="cart-chip active" aria-label="Open shopping cart">
+        <span>Cart</span>
+        <span class="cart-count" data-cart-count>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="page-shell">
+      <h1 class="section-title">Your Cart</h1>
+      <p class="section-subtitle">Manage quantities, remove products, and continue to secure checkout.</p>
+
+      <section class="cart-layout">
+        <div class="cart-list" data-cart-items></div>
+
+        <aside class="summary-card">
+          <h2>Summary</h2>
+          <div class="summary-line">
+            <span>Subtotal</span>
+            <strong data-cart-subtotal>$0</strong>
+          </div>
+          <div class="summary-line">
+            <span>Shipping</span>
+            <strong data-cart-shipping>$0</strong>
+          </div>
+          <div class="summary-line total">
+            <span>Total</span>
+            <strong data-cart-total>$0</strong>
+          </div>
+          <button class="btn checkout-btn" type="button" data-go-checkout>Go to Checkout</button>
+        </aside>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="page-shell">Shipping is free for orders above $220.</div>
+  </footer>
+
+  <div class="toast" data-toast aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
